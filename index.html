@@ -73,7 +73,7 @@
 .sum__value { font: 400 28px/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
 .sum__how { font-size: 14px; line-height: 20px; color: var(--muted); margin-top: -6px; margin-bottom: 14px; }
 .book .pl-photo img { height: 100%; }
-.cf { display: flex; flex-direction: column; align-items: center; --cf-card: clamp(150px, 13.5vw, 184px); }
+.cf { display: flex; flex-direction: column; align-items: center; --cf-card: clamp(150px, 20vw, 264px); }
 .cf__stage { position: relative; width: 100vw; margin-inline: calc(50% - 50vw); }
 .cf__frame { overflow: hidden; padding: 56px 0 64px; margin-block: -24px; outline: none; cursor: grab; touch-action: pan-y; perspective: calc(var(--cf-card) * 3); }
 .cf__frame:active { cursor: grabbing; }
@@ -92,10 +92,10 @@
 .cf__meta div { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; }
 .cf__meta dt { color: #514a42; } .cf__meta dd { margin: 0; font-weight: 500; color: #171513; }
 .cf__btn { margin-top: 20px; }
-@media (min-width: 640px) { .cf__meta { display: flex; justify-content: center; gap: 40px; width: auto; margin-top: 8px; } .cf__meta div { flex-direction: column; align-items: center; gap: 2px; padding: 0; } .cf__frame { padding: 32px 0 40px; } .cf__btn { margin-top: 14px; } footer.closing > .wrap { row-gap: 40px; } }
+@media (min-width: 640px) { .cf__meta { display: flex; justify-content: center; gap: 40px; width: auto; margin-top: 20px; } .cf__meta div { flex-direction: column; align-items: center; gap: 2px; padding: 0; } }
 @media (max-width: 639px) { .cf { --cf-card: 58vw; } .cf__nav { display: none; } }
 .cf__sub { min-height: 24px; }
-footer.closing { overflow-x: clip; }
+#studiya { overflow-x: clip; }
 @media (max-width: 639px) { .book__form { padding: 24px; } .book__form .two { grid-template-columns: 1fr; gap: 0; } .price-foot { grid-template-columns: 1fr; } .sum__value { font-size: 22px; } }
 </style>
 </head>
@@ -155,6 +155,45 @@ footer.closing { overflow-x: clip; }
         <div class="btn-row"><a class="btn btn--primary" href="#bron">Забронировать зал</a></div>
       </div>
     </div></div>
+  </section>
+
+  <section class="section" id="studiya" aria-labelledby="studiya-h">
+    <div class="wrap">
+    <div class="cf" role="region" aria-roledescription="carousel" aria-label="Фото залов Photo Factory">
+      <div class="cf__stage">
+        <div class="cf__frame" tabindex="0" aria-label="Листайте стрелками или перетаскивайте">
+          <div class="cf__track">
+            <div class="cf__card" data-sub="Белый зал: лепнина, камин, большие окна"><img src="img/cf/zal.webp" width="560" height="560" alt="Белый зал: лепнина, камин, большие окна" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Красное кресло у лепнины"><img src="img/cf/kreslo.webp" width="560" height="560" alt="Красное кресло у лепнины" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Зеркало в раме над камином"><img src="img/cf/zerkalo.webp" width="560" height="560" alt="Зеркало в раме над камином" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Белый зал в дневном свете"><img src="img/cf/okna.webp" width="560" height="560" alt="Белый зал в дневном свете" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Лофт: часы и чёрная стена"><img src="img/cf/chasy.webp" width="560" height="560" alt="Лофт: часы и чёрная стена" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Ростовое зеркало в лофте"><img src="img/cf/chasy-zerkalo.webp" width="560" height="560" alt="Ростовое зеркало в лофте" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Лофт и проход в белый зал"><img src="img/cf/loft.webp" width="560" height="560" alt="Лофт и проход в белый зал" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Пианино у чёрной стены"><img src="img/cf/pianino.webp" width="560" height="560" alt="Пианино у чёрной стены" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Бронзовый холст"><img src="img/cf/holst.webp" width="560" height="560" alt="Бронзовый холст" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Белая циклорама"><img src="img/cf/ciklorama.webp" width="560" height="560" alt="Белая циклорама" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Циклорама со светом"><img src="img/cf/svet.webp" width="560" height="560" alt="Циклорама со светом" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Гримёрка с зеркалами в лампах"><img src="img/cf/grimerka.webp" width="560" height="560" alt="Гримёрка с зеркалами в лампах" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Холл и кресло-трон"><img src="img/cf/holl.webp" width="560" height="560" alt="Холл и кресло-трон" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-sub="Зеркальная стена в холле"><img src="img/cf/koridor.webp" width="560" height="560" alt="Зеркальная стена в холле" draggable="false" loading="lazy"></div>
+          </div>
+        </div>
+        <button class="cf__nav cf__nav--prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button class="cf__nav cf__nav--next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="cf__cap">
+        <p class="cf__sub" aria-live="polite">Белый зал: лепнина, камин, большие окна</p>
+        <h2 id="studiya-h" class="cf__title">Студия изнутри</h2>
+        <dl class="cf__meta">
+          <div><dt>Аренда</dt><dd>от 8 000 ₸ / час</dd></div>
+          <div><dt>Людей в цене</dt><dd>до 8</dd></div>
+          <div><dt>Открыто</dt><dd>9:30–22:00</dd></div>
+        </dl>
+        <a class="btn btn--primary cf__btn" href="#bron">Забронировать зал<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+    </div>
+    </div>
   </section>
 
   <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
@@ -273,42 +312,8 @@ footer.closing { overflow-x: clip; }
   </section>
 </main>
 
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
+<footer class="footer" id="contact">
   <div class="wrap">
-    <div class="closing__cta cf" role="region" aria-roledescription="carousel" aria-label="Фото залов Photo Factory">
-      <div class="cf__stage">
-        <div class="cf__frame" tabindex="0" aria-label="Листайте стрелками или перетаскивайте">
-          <div class="cf__track">
-            <div class="cf__card" data-sub="Белый зал: лепнина, камин, большие окна"><img src="img/cf/zal.webp" width="560" height="560" alt="Белый зал: лепнина, камин, большие окна" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Красное кресло у лепнины"><img src="img/cf/kreslo.webp" width="560" height="560" alt="Красное кресло у лепнины" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Зеркало в раме над камином"><img src="img/cf/zerkalo.webp" width="560" height="560" alt="Зеркало в раме над камином" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Белый зал в дневном свете"><img src="img/cf/okna.webp" width="560" height="560" alt="Белый зал в дневном свете" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Лофт: часы и чёрная стена"><img src="img/cf/chasy.webp" width="560" height="560" alt="Лофт: часы и чёрная стена" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Ростовое зеркало в лофте"><img src="img/cf/chasy-zerkalo.webp" width="560" height="560" alt="Ростовое зеркало в лофте" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Лофт и проход в белый зал"><img src="img/cf/loft.webp" width="560" height="560" alt="Лофт и проход в белый зал" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Пианино у чёрной стены"><img src="img/cf/pianino.webp" width="560" height="560" alt="Пианино у чёрной стены" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Бронзовый холст"><img src="img/cf/holst.webp" width="560" height="560" alt="Бронзовый холст" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Белая циклорама"><img src="img/cf/ciklorama.webp" width="560" height="560" alt="Белая циклорама" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Циклорама со светом"><img src="img/cf/svet.webp" width="560" height="560" alt="Циклорама со светом" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Гримёрка с зеркалами в лампах"><img src="img/cf/grimerka.webp" width="560" height="560" alt="Гримёрка с зеркалами в лампах" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Холл и кресло-трон"><img src="img/cf/holl.webp" width="560" height="560" alt="Холл и кресло-трон" draggable="false" loading="lazy"></div>
-            <div class="cf__card" data-sub="Зеркальная стена в холле"><img src="img/cf/koridor.webp" width="560" height="560" alt="Зеркальная стена в холле" draggable="false" loading="lazy"></div>
-          </div>
-        </div>
-        <button class="cf__nav cf__nav--prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-        <button class="cf__nav cf__nav--next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-      </div>
-      <div class="cf__cap">
-        <p class="cf__sub" aria-live="polite">Белый зал: лепнина, камин, большие окна</p>
-        <h2 id="close-h" class="cf__title">Студия изнутри</h2>
-        <dl class="cf__meta">
-          <div><dt>Аренда</dt><dd>от 8 000 ₸ / час</dd></div>
-          <div><dt>Людей в цене</dt><dd>до 8</dd></div>
-          <div><dt>Открыто</dt><dd>9:30–22:00</dd></div>
-        </dl>
-        <a class="btn btn--primary cf__btn" href="#bron">Забронировать зал<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-      </div>
-    </div>
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
