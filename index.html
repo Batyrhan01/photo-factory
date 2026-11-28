@@ -66,7 +66,7 @@
 .book__form .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .book__form .field { margin-bottom: 10px; }
 .book__form input, .book__form select { width: 100%; background: #fff; }
-.book__form .check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 16px; }
+.book__form .check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 16px; align-self: end; margin-bottom: 10px; }
 .book__form .check input { width: 20px; height: 20px; accent-color: var(--p-ink); }
 .sum { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; margin: 6px 0 14px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .sum__label { font-size: 16px; color: var(--muted); }
@@ -148,7 +148,7 @@
               <a class="link" href="https://2gis.kz/astana/firm/70000001034536210" target="_blank" rel="noopener">Открыть в 2ГИС</a>
             </div>
             <div class="visit__col">
-              <dl class="hours" data-tz="Asia/Almaty"><dt data-days="mon to sun">Пн–Вс</dt><dd>9:30–22:00</dd><dt>Запись</dt><dd>заранее</dd></dl>
+              <dl class="hours" data-tz="Asia/Almaty"><dt data-days="mon to sun">Пн–Вс</dt><dd>9:30–22:00</dd><dt>Бронь</dt><dd>9:30–21:30</dd></dl>
             </div>
           </div>
           <ul class="visit__rows">
@@ -171,23 +171,23 @@
       <div class="price-side span-6">
         <div>
           <h2 id="cena-h">Цена часа зависит от дня</h2>
-          <p class="price-note">По прайсу студии. Точную сумму на вашу дату назовёт администратор.</p>
+          <p class="price-note">Прайс из сторис студии. Час съёмки 55 минут, минимум один час.</p>
         </div>
         <div class="price-group">
           <p class="t-label">Будни</p>
           <ul class="rows">
-            <li><span class="rows__name">До 12:00</span><span class="rows__value">8 000 ₸</span></li>
-            <li><span class="rows__name">12:00–22:00</span><span class="rows__value">10 000 ₸</span></li>
+            <li><span class="rows__name">9:00–12:00</span><span class="rows__value">8 000 ₸</span></li>
+            <li><span class="rows__name">12:00–21:00</span><span class="rows__value">10 000 ₸</span></li>
           </ul>
         </div>
         <div class="price-group">
           <p class="t-label">Выходные и ночь</p>
           <ul class="rows">
-            <li><span class="rows__name">Сб, Вс, праздники до 22:00</span><span class="rows__value">12 000 ₸</span></li>
-            <li><span class="rows__name">Любой день после 22:00, по договорённости</span><span class="rows__value">15 000 ₸</span></li>
+            <li><span class="rows__name">Сб, Вс, праздники 9:00–21:00</span><span class="rows__value">12 000 ₸</span></li>
+            <li><span class="rows__name">Ночной тариф, 21:00–9:00</span><span class="rows__value">15 000 ₸</span></li>
           </ul>
         </div>
-        <p class="price-note">Со вспышками Profoto D2 час дороже на 50%. Абонемент: 5 часов за 45 000 ₸, 10 за 80 000 ₸, 15 за 105 000 ₸.</p>
+        <p class="price-note">Акция 2+1: бронируете два часа, третий в подарок, если все три в одном тарифе (на ночной не действует). Вспышки Profoto плюс 50% к аренде. Больше 8 человек: 1 000 ₸ за каждого следующего.</p>
       </div>
       <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/tall-zal.webp" width="960" height="1200" alt="Красное кресло у белой стены с лепниной, рядом бархатная штора и дерево в кадке" loading="lazy"></figure>
     </div>
@@ -197,20 +197,21 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="zaly-h">Залы студии</h2>
-        <p>Час аренды не привязан к залу. Есть гримёрка с зеркалами в лампах. Свет: Profoto D1 и D2, Aputure 600D Pro, Amaran 300c.</p>
+        <p>Час аренды не привязан к залу, гримёрка входит в аренду. Свет: Profoto D1 и D2, Aputure 600D Pro, Amaran 300c, Jinbei EF-200V и DM-6.</p>
+        <p>В студии чистая сменная обувь. На циклораму в тапочках или обуви со скотчем на подошве, без еды, напитков и воды. С животными можно, без доплаты.</p>
       </div>
       <div class="grid rooms">
-      <a class="tile span-4" href="#bron" style="--tile-ratio: 1 / 1">
+      <a class="tile span-4" href="#bron" style="--tile-ratio: 5 / 4">
         <div class="tile__media"><img src="img/room-zal.webp" width="600" height="800" alt="Белый камин с лепниной, свечи, банкетка и белые стулья" loading="lazy"></div>
         <div class="tile__head"><h3>Белый зал</h3></div>
         <p class="tile__facts">Лепнина, камин, люстра, большие окна.</p>
       </a>
-      <a class="tile span-4" href="#bron" style="--tile-ratio: 1 / 1">
+      <a class="tile span-4" href="#bron" style="--tile-ratio: 5 / 4">
         <div class="tile__media"><img src="img/room-loft.webp" width="600" height="800" alt="Чёрная стена с пианино, лампой и красными цветами, рядом кирпич" loading="lazy"></div>
         <div class="tile__head"><h3>Лофт</h3></div>
         <p class="tile__facts">Чёрная стена, пианино, часы, кирпич.</p>
       </a>
-      <a class="tile span-4" href="#bron" style="--tile-ratio: 1 / 1">
+      <a class="tile span-4" href="#bron" style="--tile-ratio: 5 / 4">
         <div class="tile__media"><img src="img/room-ciklorama.webp" width="600" height="800" alt="Белая циклорама с трековыми лампами и стулом посередине" loading="lazy"></div>
         <div class="tile__head"><h3>Циклорама</h3></div>
         <p class="tile__facts">Для белых платьев закажите уборку заранее.</p>
@@ -225,7 +226,7 @@
       <div class="span-6">
         <div class="section-head">
           <h2 id="bron-h">Бронь через WhatsApp</h2>
-          <p>Выберите день и время, форма посчитает сумму по прайсу и откроет WhatsApp с готовым текстом.</p>
+          <p>Форма посчитает сумму по прайсу и откроет WhatsApp с готовым текстом. Бронь подтверждается предоплатой 50%.</p>
         </div>
         <form class="book__form" id="wa-form" action="https://wa.me/77780041014" method="get" target="_blank">
           <div class="two">
@@ -236,7 +237,10 @@
             <div class="field"><label for="f-time">Начало</label><select id="f-time" name="t"></select></div>
             <div class="field"><label for="f-hours">Сколько часов</label><select id="f-hours" name="h"><option value="1">1 час</option><option value="2" selected>2 часа</option><option value="3">3 часа</option><option value="4">4 часа</option><option value="5">5 часов</option><option value="6">6 часов</option></select></div>
           </div>
-          <label class="check" for="f-pro"><input id="f-pro" name="p" type="checkbox"> Нужны вспышки Profoto D2</label>
+          <div class="two">
+            <div class="field"><label for="f-people">Сколько человек</label><input id="f-people" name="n" type="text" inputmode="numeric" autocomplete="off" placeholder="например, 3"></div>
+            <label class="check" for="f-pro"><input id="f-pro" name="p" type="checkbox"> Нужны вспышки Profoto</label>
+          </div>
           <div class="sum" aria-live="polite"><span class="sum__label">По прайсу</span><span class="sum__value" id="sum">20 000 ₸</span></div>
           <p class="sum__how" id="sum-how">2 часа по 10 000 ₸</p>
           <div class="btn-row"><button class="btn btn--primary" type="submit">Отправить в WhatsApp</button></div>
@@ -281,24 +285,32 @@
 (function () {
   var f = document.getElementById('wa-form');
   var tSel = f.elements.t, out = document.getElementById('sum'), how = document.getElementById('sum-how');
-  var starts = ['9:30'];
-  for (var h = 10; h <= 21; h++) starts.push(h + ':00');
+  var starts = ['9:00', '9:30'];
+  for (var h = 10; h <= 22; h++) starts.push(h + ':00');
   starts.forEach(function (s) { var o = document.createElement('option'); o.textContent = s; o.value = s; if (s === '14:00') o.selected = true; tSel.appendChild(o); });
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₸'; }
+  function hrs(c) { return c + (c === 1 ? ' час' : c < 5 ? ' часа' : ' часов'); }
   function rate(day, hr) {
-    if (hr >= 22) return 15000;
+    hr = hr % 24;
+    if (hr < 9 || hr >= 21) return 15000;
     if (day === 'we') return 12000;
     return hr < 12 ? 8000 : 10000;
   }
   function calc() {
     var p = tSel.value.split(':'), start = +p[0] + (+p[1] || 0) / 60, n = +f.elements.h.value, day = f.elements.k.value;
-    var pro = f.elements.p.checked ? 1.5 : 1, total = 0, parts = {};
-    for (var i = 0; i < n; i++) { var r = rate(day, start + i) * pro; total += r; parts[r] = (parts[r] || 0) + 1; }
+    var pro = f.elements.p.checked ? 1.5 : 1, rates = [], parts = {}, total = 0, notes = [];
+    for (var i = 0; i < n; i++) { var r = rate(day, start + i); rates.push(r); parts[r] = (parts[r] || 0) + 1; total += r; }
+    var gift = n === 3 && rates[0] === rates[1] && rates[1] === rates[2] && rates[0] !== 15000;
+    if (gift) { total -= rates[2]; notes.push('третий час в подарок по акции 2+1'); }
+    total = Math.round(total * pro);
+    var people = parseInt(f.elements.n.value, 10) || 0;
+    if (people > 8) { total += (people - 8) * 1000; notes.push('плюс ' + fmt((people - 8) * 1000) + ' за гостей сверх восьми'); }
+    if (pro > 1) notes.push('с Profoto плюс 50%');
     out.textContent = fmt(total);
-    how.textContent = Object.keys(parts).map(function (r) { var c = parts[r]; return c + (c === 1 ? ' час' : c < 5 ? ' часа' : ' часов') + ' по ' + fmt(+r); }).join(', ') + (start + n > 22 ? '. После 22:00 по договорённости' : '');
+    how.textContent = Object.keys(parts).map(function (r) { return hrs(parts[r]) + ' по ' + fmt(+r); }).join(', ') + (notes.length ? ', ' + notes.join(', ') : '');
     return total;
   }
-  f.addEventListener('change', calc); calc();
+  f.addEventListener('change', calc); f.addEventListener('input', calc); calc();
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     var v = function (n) { return (f.elements[n].value || '').trim(); };
@@ -306,7 +318,8 @@
     if (v('d')) lines.push('Дата: ' + v('d'));
     lines.push('День: ' + f.elements.k.options[f.elements.k.selectedIndex].text.toLowerCase());
     lines.push('Начало: ' + v('t') + ', часов: ' + v('h'));
-    if (f.elements.p.checked) lines.push('Нужны вспышки Profoto D2');
+    if (v('n')) lines.push('Человек: ' + v('n'));
+    if (f.elements.p.checked) lines.push('Нужны вспышки Profoto');
     lines.push('По прайсу на сайте выходит ' + fmt(calc()) + '. Подскажите, свободно ли это время?');
     window.open('https://wa.me/77780041014?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
   });
